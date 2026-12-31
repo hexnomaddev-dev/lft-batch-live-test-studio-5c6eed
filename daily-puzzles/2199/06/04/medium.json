@@ -1,0 +1,90 @@
+{
+  "format": "lets-fix-tracks.player-puzzle",
+  "schemaVersion": "1.0.0",
+  "puzzleId": "lft_daily_2199-06-04_medium",
+  "title": "The Station after Dark",
+  "difficulty": "medium",
+  "gridSize": 9,
+  "terminals": {
+    "start": {
+      "row": 0,
+      "col": 3,
+      "piece": "TOP_RIGHT",
+      "externalSide": "NORTH"
+    },
+    "destination": {
+      "row": 8,
+      "col": 3,
+      "piece": "VERTICAL",
+      "externalSide": "SOUTH"
+    }
+  },
+  "clues": {
+    "rows": [
+      4,
+      7,
+      6,
+      6,
+      3,
+      2,
+      1,
+      1,
+      1
+    ],
+    "cols": [
+      0,
+      3,
+      4,
+      8,
+      6,
+      4,
+      3,
+      3,
+      0
+    ]
+  },
+  "givens": {
+    "fixedTracks": [
+      {
+        "row": 4,
+        "col": 5,
+        "piece": "HORIZONTAL"
+      },
+      {
+        "row": 3,
+        "col": 7,
+        "piece": "TOP_LEFT"
+      },
+      {
+        "row": 3,
+        "col": 4,
+        "piece": "TOP_RIGHT"
+      },
+      {
+        "row": 2,
+        "col": 2,
+        "piece": "BOTTOM_LEFT"
+      },
+      {
+        "row": 0,
+        "col": 4,
+        "piece": "BOTTOM_LEFT"
+      },
+      {
+        "row": 3,
+        "col": 6,
+        "piece": "BOTTOM_RIGHT"
+      }
+    ],
+    "fixedEmpty": [
+      {
+        "row": 5,
+        "col": 5
+      },
+      {
+        "row": 7,
+        "col": 8
+      }
+    ]
+  }
+}
