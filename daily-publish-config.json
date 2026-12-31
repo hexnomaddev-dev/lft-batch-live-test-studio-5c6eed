@@ -1,0 +1,10 @@
+{
+  "format": "lft.publisher-config",
+  "version": 1,
+  "repository": "hexnomaddev-dev/lft-batch-live-test-studio-5c6eed",
+  "branch": "main",
+  "baseUrl": "https://hexnomaddev-dev.github.io/lft-batch-live-test-studio-5c6eed/",
+  "pagesWorkflow": "pages.yml",
+  "publicKey": "-----BEGIN PUBLIC KEY-----\nMIIBojANBgkqhkiG9w0BAQEFAAOCAY8AMIIBigKCAYEArOv3G3xJUvwqOotdpFMa\nps43BATE3A9c8aDpiOknmyY3xkGXeSnvAHt28taaievKHNc98x/RiR8N2+AbigoF\nA0koXH3c1fDh/azNythEqhgcUAo32zKQ3n6Pg66qqyHNt4LvbmSJjMROAmL1DvvL\nSc/KVP11EG9b9z6ErU4onaJ9PHCSk3tIWE1bPS4sCyk5nHTBNk/89cAeJ3N5TeSp\nHGvNeDKEzWKHqKFnySHJjHem/Y6PAELhkXh9ihyEYToPRwfgTp3KOmlvBeyYmEue\nEzCnpm3VWCyhkNOBf18HuLL+Q0qhNXYjKzO3Dv0X7GqtWev8MLo2h+67WVZvKGb8\nOV9eSLosHF6Go7D+Ax5x/YQAFUKmHt9AjH0/QiYVk9sus5qUsTcuEaAVKMvM6Gzv\n6ntJkVlQHXmB5M4mJFZrPA21r/0SQCcPPRPDMAj+hd/uCbIHk1sNixM8uFDg7ccR\nLswcMYpx5B1Zy4h7zJAzv+4fjdoythjjoG9iZwvmtanzAgMBAAE=\n-----END PUBLIC KEY-----\n",
+  "testOnly": true
+}
