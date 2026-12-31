@@ -5,12 +5,19 @@
   "batchId": "3af287f33c356c4928b6829345ca068db9a1fd6edcf4451d64fbf15f91a503a2",
   "mode": "scheduled",
   "schedulerRunId": 52992341579,
-  "phase": "Wait for GitHub Pages",
-  "state": "DEPLOYMENT_PENDING",
-  "updatedAt": "2026-12-31T15:40:47.392Z",
+  "phase": "Verify all five public HTTPS files",
+  "state": "VERIFICATION_PENDING",
+  "updatedAt": "2026-12-31T15:41:24.380Z",
   "commit": "f164e5d6e67200424d9a71340682f6e3c92b0428",
   "deploymentIntent": {
     "correlation": "47737860-c3a8-48fe-acf8-9399eb307e24",
     "requestedAt": "2026-12-31T15:40:47.392Z"
+  },
+  "deployment": {
+    "status": "success",
+    "url": "https://github.com/hexnomaddev-dev/lft-batch-live-test-studio-5c6eed/actions/runs/52992562633",
+    "runId": 52992562633,
+    "commit": "4b0831ae3c30a4829926a54afc0b788c1ea3f16a",
+    "completedAt": "2026-12-31T15:41:22Z"
   }
 }
