@@ -1,0 +1,85 @@
+{
+  "format": "lets-fix-tracks.player-puzzle",
+  "schemaVersion": "1.0.0",
+  "puzzleId": "lft_daily_2199-06-02_medium",
+  "title": "The Sunlit Signal Box",
+  "difficulty": "medium",
+  "gridSize": 9,
+  "terminals": {
+    "start": {
+      "row": 0,
+      "col": 7,
+      "piece": "VERTICAL",
+      "externalSide": "NORTH"
+    },
+    "destination": {
+      "row": 7,
+      "col": 0,
+      "piece": "HORIZONTAL",
+      "externalSide": "WEST"
+    }
+  },
+  "clues": {
+    "rows": [
+      1,
+      2,
+      3,
+      2,
+      2,
+      1,
+      8,
+      8,
+      4
+    ],
+    "cols": [
+      1,
+      2,
+      2,
+      2,
+      1,
+      3,
+      5,
+      8,
+      7
+    ]
+  },
+  "givens": {
+    "fixedTracks": [
+      {
+        "row": 6,
+        "col": 6,
+        "piece": "BOTTOM_RIGHT"
+      },
+      {
+        "row": 7,
+        "col": 8,
+        "piece": "BOTTOM_LEFT"
+      },
+      {
+        "row": 5,
+        "col": 8,
+        "piece": "VERTICAL"
+      },
+      {
+        "row": 1,
+        "col": 7,
+        "piece": "TOP_LEFT"
+      },
+      {
+        "row": 7,
+        "col": 1,
+        "piece": "TOP_LEFT"
+      }
+    ],
+    "fixedEmpty": [
+      {
+        "row": 4,
+        "col": 2
+      },
+      {
+        "row": 4,
+        "col": 5
+      }
+    ]
+  }
+}
