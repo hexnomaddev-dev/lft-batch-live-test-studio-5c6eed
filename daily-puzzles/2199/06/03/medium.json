@@ -1,0 +1,86 @@
+{
+  "format": "lets-fix-tracks.player-puzzle",
+  "schemaVersion": "1.0.0",
+  "puzzleId": "lft_daily_2199-06-03_medium",
+  "title": "Beyond the Ballast Heap",
+  "difficulty": "medium",
+  "gridSize": 9,
+  "terminals": {
+    "start": {
+      "row": 0,
+      "col": 4,
+      "piece": "VERTICAL",
+      "externalSide": "NORTH"
+    },
+    "destination": {
+      "row": 8,
+      "col": 4,
+      "piece": "VERTICAL",
+      "externalSide": "SOUTH"
+    }
+  },
+  "clues": {
+    "rows": [
+      4,
+      4,
+      6,
+      5,
+      4,
+      3,
+      3,
+      1,
+      1
+    ],
+    "cols": [
+      0,
+      3,
+      6,
+      7,
+      9,
+      4,
+      2,
+      0,
+      0
+    ]
+  },
+  "givens": {
+    "fixedTracks": [
+      {
+        "row": 3,
+        "col": 4,
+        "piece": "TOP_LEFT"
+      },
+      {
+        "row": 1,
+        "col": 3,
+        "piece": "VERTICAL"
+      },
+      {
+        "row": 2,
+        "col": 1,
+        "piece": "TOP_RIGHT"
+      },
+      {
+        "row": 4,
+        "col": 5,
+        "piece": "TOP_LEFT"
+      },
+      {
+        "row": 4,
+        "col": 4,
+        "piece": "BOTTOM_RIGHT"
+      },
+      {
+        "row": 3,
+        "col": 3,
+        "piece": "BOTTOM_RIGHT"
+      },
+      {
+        "row": 1,
+        "col": 1,
+        "piece": "VERTICAL"
+      }
+    ],
+    "fixedEmpty": []
+  }
+}

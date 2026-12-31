@@ -1,0 +1,73 @@
+{
+  "format": "lets-fix-tracks.player-puzzle",
+  "schemaVersion": "1.0.0",
+  "puzzleId": "lft_daily_2199-06-03_easy",
+  "title": "Where the Signals Shine",
+  "difficulty": "easy",
+  "gridSize": 6,
+  "terminals": {
+    "start": {
+      "row": 0,
+      "col": 2,
+      "piece": "TOP_LEFT",
+      "externalSide": "NORTH"
+    },
+    "destination": {
+      "row": 3,
+      "col": 0,
+      "piece": "HORIZONTAL",
+      "externalSide": "WEST"
+    }
+  },
+  "clues": {
+    "rows": [
+      2,
+      2,
+      3,
+      5,
+      5,
+      3
+    ],
+    "cols": [
+      1,
+      4,
+      5,
+      4,
+      4,
+      2
+    ]
+  },
+  "givens": {
+    "fixedTracks": [
+      {
+        "row": 4,
+        "col": 5,
+        "piece": "BOTTOM_LEFT"
+      },
+      {
+        "row": 3,
+        "col": 2,
+        "piece": "TOP_RIGHT"
+      },
+      {
+        "row": 0,
+        "col": 1,
+        "piece": "BOTTOM_RIGHT"
+      }
+    ],
+    "fixedEmpty": [
+      {
+        "row": 2,
+        "col": 0
+      },
+      {
+        "row": 0,
+        "col": 5
+      },
+      {
+        "row": 0,
+        "col": 4
+      }
+    ]
+  }
+}
