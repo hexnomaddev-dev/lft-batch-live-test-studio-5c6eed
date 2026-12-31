@@ -6,8 +6,8 @@
   "mode": "scheduled",
   "schedulerRunId": 52992341579,
   "phase": "Verify all five public HTTPS files",
-  "state": "VERIFICATION_PENDING",
-  "updatedAt": "2026-12-31T15:41:24.380Z",
+  "state": "PUBLISHED_VERIFIED",
+  "updatedAt": "2026-12-31T15:41:28.810Z",
   "commit": "f164e5d6e67200424d9a71340682f6e3c92b0428",
   "deploymentIntent": {
     "correlation": "47737860-c3a8-48fe-acf8-9399eb307e24",
@@ -19,5 +19,28 @@
     "runId": 52992562633,
     "commit": "4b0831ae3c30a4829926a54afc0b788c1ea3f16a",
     "completedAt": "2026-12-31T15:41:22Z"
-  }
+  },
+  "url": "https://hexnomaddev-dev.github.io/lft-batch-live-test-studio-5c6eed/daily-puzzles/2199/06/04/manifest.json",
+  "verifiedFiles": [
+    "easy.json",
+    "medium.json",
+    "hard.json",
+    "expert.json",
+    "manifest.json"
+  ],
+  "verifiedAt": "2026-12-31T15:41:26.998Z",
+  "checksums": {
+    "easy.json": "42b1f4c555bfced2023f89e219d9e354fed04a7d464c97ca97d0f6dc8752abf7",
+    "medium.json": "08d85408b48d5dc21944d74d226569072c0d37016e23cddb1cfb9f30c24f6408",
+    "hard.json": "b788d0fd2f24c083099bfb3e3d978228d6dd5e3a46bd56c21fde3eacf1bc120e",
+    "expert.json": "795800943754e0f8dba7f566b04b702b173b2c779b7b75e992471d6e7c907f4e",
+    "manifest.json": "3074e290824d9a99f863fd0667054eb0f7efeac54c8c9519d39e1dab4c9ca02d"
+  },
+  "publishedAt": "2026-12-31T15:41:22Z",
+  "error": null,
+  "errorCode": null,
+  "failedPhase": null,
+  "failedAt": null,
+  "failedSchedulerRunId": null,
+  "recoverable": false
 }
