@@ -1,6 +1,8 @@
 {
   "format": "lft.publisher-lock",
   "version": 1,
-  "owner": null,
-  "releasedAt": "2026-12-31T10:23:00.029Z"
+  "owner": "dcca4132-5dcb-470c-96da-d0bf3e10d56e",
+  "kind": "native",
+  "runId": null,
+  "expiresAt": "2026-12-31T17:38:51.755Z"
 }
