@@ -7,6 +7,10 @@
   "schedulerRunId": 52992341579,
   "phase": "Wait for GitHub Pages",
   "state": "DEPLOYMENT_PENDING",
-  "updatedAt": "2026-12-31T15:39:47.559Z",
-  "commit": "fa5574f2523eb3a485e13fc0025a07a45d46ef9f"
+  "updatedAt": "2026-12-31T15:39:49.874Z",
+  "commit": "fa5574f2523eb3a485e13fc0025a07a45d46ef9f",
+  "deploymentIntent": {
+    "correlation": "6625278d-b105-4b9a-8781-bcba3f12b79d",
+    "requestedAt": "2026-12-31T15:39:49.874Z"
+  }
 }
