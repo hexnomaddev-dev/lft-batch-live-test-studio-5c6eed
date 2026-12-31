@@ -1,0 +1,22 @@
+{
+  "format": "lft.publisher-batch",
+  "version": 1,
+  "batchId": "70b841ccefc8fca252f9eb444742ba76cb673c6414500972ad2703760b6ce53a",
+  "createdAt": "2026-12-31T10:18:56.158Z",
+  "packages": [
+    {
+      "date": "2199-06-01",
+      "packageId": "179081ec78aad86bfa164c65d38f4836694c6a1b5b04deae9f0b6e7808ad208a",
+      "path": "daily-publish-queue/packages/2199-06-01/179081ec78aad86bfa164c65d38f4836694c6a1b5b04deae9f0b6e7808ad208a.json",
+      "sha256": "4e2ca446d5fc75090b85372d4bbc49408b914fef5c93b18791ccc737a89c4575",
+      "backfill": false
+    },
+    {
+      "date": "2199-06-02",
+      "packageId": "1f5908d050445f4ea02a4076bb044168b5d6f7779c32702fc45c08db1d96cb91",
+      "path": "daily-publish-queue/packages/2199-06-02/1f5908d050445f4ea02a4076bb044168b5d6f7779c32702fc45c08db1d96cb91.json",
+      "sha256": "bfa4cea9efcfd4617ffa3dcd13670e9a6e93f9a4c91b2a8cc6080f76d33bbcfe",
+      "backfill": false
+    }
+  ]
+}
