@@ -1,0 +1,59 @@
+{
+  "format": "lets-fix-tracks.player-puzzle",
+  "schemaVersion": "1.0.0",
+  "puzzleId": "lft_daily_2199-06-01_easy",
+  "title": "The Siding at Dawn",
+  "difficulty": "easy",
+  "gridSize": 6,
+  "terminals": {
+    "start": {
+      "row": 0,
+      "col": 1,
+      "piece": "VERTICAL",
+      "externalSide": "NORTH"
+    },
+    "destination": {
+      "row": 5,
+      "col": 0,
+      "piece": "HORIZONTAL",
+      "externalSide": "WEST"
+    }
+  },
+  "clues": {
+    "rows": [
+      1,
+      2,
+      1,
+      2,
+      2,
+      3
+    ],
+    "cols": [
+      1,
+      5,
+      5,
+      0,
+      0,
+      0
+    ]
+  },
+  "givens": {
+    "fixedTracks": [
+      {
+        "row": 5,
+        "col": 1,
+        "piece": "HORIZONTAL"
+      }
+    ],
+    "fixedEmpty": [
+      {
+        "row": 4,
+        "col": 5
+      },
+      {
+        "row": 1,
+        "col": 4
+      }
+    ]
+  }
+}

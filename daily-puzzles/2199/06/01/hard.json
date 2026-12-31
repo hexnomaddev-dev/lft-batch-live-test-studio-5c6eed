@@ -1,0 +1,85 @@
+{
+  "format": "lets-fix-tracks.player-puzzle",
+  "schemaVersion": "1.0.0",
+  "puzzleId": "lft_daily_2199-06-01_hard",
+  "title": "A Lonely Departure",
+  "difficulty": "hard",
+  "gridSize": 11,
+  "terminals": {
+    "start": {
+      "row": 4,
+      "col": 10,
+      "piece": "TOP_RIGHT",
+      "externalSide": "EAST"
+    },
+    "destination": {
+      "row": 10,
+      "col": 5,
+      "piece": "BOTTOM_LEFT",
+      "externalSide": "SOUTH"
+    }
+  },
+  "clues": {
+    "rows": [
+      0,
+      0,
+      0,
+      2,
+      5,
+      4,
+      6,
+      4,
+      5,
+      7,
+      5
+    ],
+    "cols": [
+      0,
+      0,
+      4,
+      7,
+      7,
+      2,
+      2,
+      2,
+      4,
+      5,
+      5
+    ]
+  },
+  "givens": {
+    "fixedTracks": [
+      {
+        "row": 7,
+        "col": 10,
+        "piece": "VERTICAL"
+      },
+      {
+        "row": 4,
+        "col": 8,
+        "piece": "BOTTOM_RIGHT"
+      },
+      {
+        "row": 9,
+        "col": 3,
+        "piece": "VERTICAL"
+      },
+      {
+        "row": 8,
+        "col": 4,
+        "piece": "VERTICAL"
+      },
+      {
+        "row": 7,
+        "col": 4,
+        "piece": "BOTTOM_LEFT"
+      },
+      {
+        "row": 7,
+        "col": 3,
+        "piece": "TOP_RIGHT"
+      }
+    ],
+    "fixedEmpty": []
+  }
+}
